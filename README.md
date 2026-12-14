@@ -1,4 +1,4 @@
-# Hi, I'm Irfan Haque 👋
+# Hi, I'm Irfan 👋
 
 ### Finance Graduate | Data Analytics & Business Intelligence
 
